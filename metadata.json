@@ -1,0 +1,8 @@
+{
+  "name": "AI Wiki Quiz Generator",
+  "description": "An advanced AI-powered platform that transforms Wikipedia articles into interactive quizzes, including image generation and an AI chatbot.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
